@@ -1,5 +1,20 @@
 # Changelog
 
+## [0.0.26](https://github.com/bakerkj/ha-aruba-ap/compare/v0.0.25...v0.0.26) (2026-11-29)
+
+
+### Bug Fixes
+
+* **snmp:** apply the configured timeout and retries to every request ([#224](https://github.com/bakerkj/ha-aruba-ap/issues/224)) ([b13a663](https://github.com/bakerkj/ha-aruba-ap/commit/b13a66355767aeba68d2c4e510ef3dc2ad0d3f89))
+* **snmp:** resolve hosts off the event loop, honouring the DNS TTL ([#227](https://github.com/bakerkj/ha-aruba-ap/issues/227)) ([1855510](https://github.com/bakerkj/ha-aruba-ap/commit/1855510aecf7b4f25a5f4b984206873f215b597f))
+
+
+### Miscellaneous Chores
+
+* **deps:** lock file maintenance ([#222](https://github.com/bakerkj/ha-aruba-ap/issues/222)) ([3dea53d](https://github.com/bakerkj/ha-aruba-ap/commit/3dea53d3d4d623ccfff5b5d16ee1493ea78820f5))
+* **deps:** update dependency uv to v0.13.10 ([#226](https://github.com/bakerkj/ha-aruba-ap/issues/226)) ([3911fd6](https://github.com/bakerkj/ha-aruba-ap/commit/3911fd60023a30655e41da842756888667080409))
+* **deps:** update pre-commit hook python-jsonschema/check-jsonschema to v0.40.0 ([#225](https://github.com/bakerkj/ha-aruba-ap/issues/225)) ([78f9e99](https://github.com/bakerkj/ha-aruba-ap/commit/78f9e99bb430de699f191acba3325089f334488f))
+
 ## [0.0.25](https://github.com/bakerkj/ha-aruba-ap/compare/v0.0.24...v0.0.25) (2026-11-24)
 
 

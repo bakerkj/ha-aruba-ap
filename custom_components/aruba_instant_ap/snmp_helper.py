@@ -12,6 +12,8 @@ from puresnmp import V1, V2C, Client
 from puresnmp.exc import SnmpError
 from x690.types import ObjectIdentifier, OctetString
 
+from .dns_cache import async_resolve_host
+
 _LOGGER = logging.getLogger(__name__)
 
 _PLUGINS_PREWARMED = False
@@ -146,9 +148,12 @@ async def async_snmp_get(
     """Async SNMP GET for a single OID. Returns None on any failure."""
     if not oid or not oid.strip():
         return None
+    address = await async_resolve_host(host)
+    if address is None:
+        return None
     try:
         client = _make_client(
-            host, _credentials(community, snmp_version), snmp_port, timeout, retries
+            address, _credentials(community, snmp_version), snmp_port, timeout, retries
         )
         value = await client.get(ObjectIdentifier(oid))
         return _value_to_str(value)
@@ -175,10 +180,14 @@ async def async_snmp_walk(
     if not base_oid or not base_oid.strip():
         return {}
 
+    address = await async_resolve_host(host)
+    if address is None:
+        return {}
+
     results: dict[str, str] = {}
     try:
         client = _make_client(
-            host, _credentials(community, snmp_version), snmp_port, timeout, retries
+            address, _credentials(community, snmp_version), snmp_port, timeout, retries
         )
         oid_obj = ObjectIdentifier(base_oid)
         walker = (

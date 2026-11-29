@@ -7,11 +7,9 @@ from __future__ import annotations
 
 import asyncio
 import logging
-from functools import partial
 
 from puresnmp import V1, V2C, Client
 from puresnmp.exc import SnmpError
-from puresnmp.transport import send_udp
 from x690.types import ObjectIdentifier, OctetString
 
 _LOGGER = logging.getLogger(__name__)
@@ -101,9 +99,19 @@ def _credentials(community: str, snmp_version: str):
     return V1(community) if snmp_version == "v1" else V2C(community)
 
 
-def _make_sender(timeout: int, retries: int):
-    """Return a sender with custom timeout and retry settings."""
-    return partial(send_udp, timeout=timeout, retries=retries)
+def _make_client(
+    host: str, credentials, snmp_port: int, timeout: int, retries: int
+) -> Client:
+    """Return a puresnmp client that uses the given timeout and retry settings.
+
+    They must be set on the client config: Client passes its own config's
+    timeout and retries to the sender on every request, overriding any values
+    bound into the sender, so a sender built with functools.partial silently
+    ran at puresnmp's defaults (6 s x 10 retries).
+    """
+    client = Client(host, credentials, port=snmp_port)
+    client.configure(timeout=timeout, retries=retries)
+    return client
 
 
 def _value_to_str(value) -> str:
@@ -139,11 +147,8 @@ async def async_snmp_get(
     if not oid or not oid.strip():
         return None
     try:
-        client = Client(
-            host,
-            _credentials(community, snmp_version),
-            port=snmp_port,
-            sender=_make_sender(timeout, retries),
+        client = _make_client(
+            host, _credentials(community, snmp_version), snmp_port, timeout, retries
         )
         value = await client.get(ObjectIdentifier(oid))
         return _value_to_str(value)
@@ -172,11 +177,8 @@ async def async_snmp_walk(
 
     results: dict[str, str] = {}
     try:
-        client = Client(
-            host,
-            _credentials(community, snmp_version),
-            port=snmp_port,
-            sender=_make_sender(timeout, retries),
+        client = _make_client(
+            host, _credentials(community, snmp_version), snmp_port, timeout, retries
         )
         oid_obj = ObjectIdentifier(base_oid)
         walker = (

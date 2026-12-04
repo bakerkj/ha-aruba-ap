@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.0.27](https://github.com/bakerkj/ha-aruba-ap/compare/v0.0.26...v0.0.27) (2026-12-04)
+
+
+### Miscellaneous Chores
+
+* **deps:** lock file maintenance ([#232](https://github.com/bakerkj/ha-aruba-ap/issues/232)) ([f545b8c](https://github.com/bakerkj/ha-aruba-ap/commit/f545b8cd8ee5180b9d1ce485730f13dcb3abb791))
+* **deps:** update dependency uv to v0.13.12 ([#229](https://github.com/bakerkj/ha-aruba-ap/issues/229)) ([94c82e1](https://github.com/bakerkj/ha-aruba-ap/commit/94c82e15a00521451e7a1a9fe77702606c906f6e))
+* **deps:** update github-actions ([#228](https://github.com/bakerkj/ha-aruba-ap/issues/228)) ([a6aa94f](https://github.com/bakerkj/ha-aruba-ap/commit/a6aa94f6ce27e15aad99a4747cf845a547b87fbe))
+* **deps:** update github-actions ([#231](https://github.com/bakerkj/ha-aruba-ap/issues/231)) ([97d46df](https://github.com/bakerkj/ha-aruba-ap/commit/97d46df2ee4d1c684bf3fbf417ecf9db7f7f8c11))
+
 ## [0.0.26](https://github.com/bakerkj/ha-aruba-ap/compare/v0.0.25...v0.0.26) (2026-11-29)
 
 

@@ -1,5 +1,23 @@
 # Changelog
 
+## [0.0.27](https://github.com/bakerkj/ha-aruba-ap/compare/v0.0.26...v0.0.27) (2026-12-11)
+
+
+### Miscellaneous Chores
+
+* **deps:** lock file maintenance ([#232](https://github.com/bakerkj/ha-aruba-ap/issues/232)) ([f545b8c](https://github.com/bakerkj/ha-aruba-ap/commit/f545b8cd8ee5180b9d1ce485730f13dcb3abb791))
+* **deps:** lock file maintenance ([#236](https://github.com/bakerkj/ha-aruba-ap/issues/236)) ([651e0fe](https://github.com/bakerkj/ha-aruba-ap/commit/651e0fe3577cf7515a4317eba2be9a6360944732))
+* **deps:** update anthropics/claude-code-action action to v1.0.296 ([#233](https://github.com/bakerkj/ha-aruba-ap/issues/233)) ([4e4dd24](https://github.com/bakerkj/ha-aruba-ap/commit/4e4dd24592b25171c4e8e8a993cb5c7a17a2a149))
+* **deps:** update dependency uv to v0.13.12 ([#229](https://github.com/bakerkj/ha-aruba-ap/issues/229)) ([94c82e1](https://github.com/bakerkj/ha-aruba-ap/commit/94c82e15a00521451e7a1a9fe77702606c906f6e))
+* **deps:** update dependency uv to v0.13.13 ([#234](https://github.com/bakerkj/ha-aruba-ap/issues/234)) ([7fc7796](https://github.com/bakerkj/ha-aruba-ap/commit/7fc77963b39d9d00b5dc58af0cdd7aeb2f37b461))
+* **deps:** update dependency uv to v0.13.14 ([#237](https://github.com/bakerkj/ha-aruba-ap/issues/237)) ([736db43](https://github.com/bakerkj/ha-aruba-ap/commit/736db43e5dca9628fedc24391ecbc1fdeeb8cae0))
+* **deps:** update github-actions ([#228](https://github.com/bakerkj/ha-aruba-ap/issues/228)) ([a6aa94f](https://github.com/bakerkj/ha-aruba-ap/commit/a6aa94f6ce27e15aad99a4747cf845a547b87fbe))
+* **deps:** update github-actions ([#231](https://github.com/bakerkj/ha-aruba-ap/issues/231)) ([97d46df](https://github.com/bakerkj/ha-aruba-ap/commit/97d46df2ee4d1c684bf3fbf417ecf9db7f7f8c11))
+* **deps:** update googleapis/release-please-action action to v5.0.1 ([#239](https://github.com/bakerkj/ha-aruba-ap/issues/239)) ([1d5f9a8](https://github.com/bakerkj/ha-aruba-ap/commit/1d5f9a83eba36a5ae8eb6678b49975bb2d47c0a5))
+* **deps:** update googleapis/release-please-action action to v5.0.2 ([#240](https://github.com/bakerkj/ha-aruba-ap/issues/240)) ([3813341](https://github.com/bakerkj/ha-aruba-ap/commit/3813341be92c3eaff8cb7802fff2f1d1e6fcf516))
+* **deps:** update pre-commit hook rbubley/mirrors-prettier to v3.10.2 ([#235](https://github.com/bakerkj/ha-aruba-ap/issues/235)) ([c521c13](https://github.com/bakerkj/ha-aruba-ap/commit/c521c131488f57196b1c00ff5b5153e966158d20))
+* **deps:** update pre-commit hooks ([#238](https://github.com/bakerkj/ha-aruba-ap/issues/238)) ([2bd1ece](https://github.com/bakerkj/ha-aruba-ap/commit/2bd1ece116fc3babacfff1d00ce48ef6efe0bd39))
+
 ## [0.0.26](https://github.com/bakerkj/ha-aruba-ap/compare/v0.0.25...v0.0.26) (2026-11-29)
 
 
